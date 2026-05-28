@@ -1,0 +1,1 @@
+console.assert.apply(console, arguments);
